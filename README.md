@@ -12,5 +12,6 @@
 <img width="1282" height="733" alt="FNPort Sign In Screen" src="https://github.com/user-attachments/assets/2a08b3b7-d13d-4182-a3e5-bc13760651fd" />
 
 ## Project Map
-<img width="800" height="920" alt="image" src="https://github.com/user-attachments/assets/77a754f7-968f-4a03-a76e-8c24c6998bba" />
+<img width="800" height="920" alt="image" src="https://github.com/user-attachments/assets/6c99b41a-4fc9-4f82-8158-6cbd327938ad" />
+
 
